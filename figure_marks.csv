@@ -1,0 +1,109 @@
+figure,panel,row,group,mark,y_pt,value
+S2,C,,No Opto,mean marker,332.8113,71.6961
+S2,C,,No Opto,error bar top,328.9847,74.0834
+S2,C,,No Opto,error bar bottom,336.6376,69.3090
+S2,C,,Opto,mean marker,335.4829,70.0294
+S2,C,,Opto,error bar top,332.8428,71.6765
+S2,C,,Opto,error bar bottom,338.1227,68.3825
+S3,A,,Trial t,error bar top,346.3335,-0.8000
+S3,A,,Trial t,error bar bottom,347.0666,-1.3999
+S3,A,,Trial t,bar end,346.7000,-1.0999
+S3,A,,Trial t+1,error bar top,344.6228,0.6001
+S3,A,,Trial t+1,error bar bottom,346.5779,-1.0000
+S3,A,,Trial t+1,bar end,345.6000,-0.1997
+S3,B,,Trial t,error bar top,363.5623,-14.9000
+S3,B,,Trial t,error bar bottom,372.6044,-22.3000
+S3,B,,Trial t,bar end,368.0830,-18.5997
+S3,B,,Trial t+1,error bar top,345.4781,-0.0999
+S3,B,,Trial t+1,error bar bottom,348.1663,-2.2999
+S3,B,,Trial t+1,bar end,346.8220,-1.1998
+S3,C,,Trial t,error bar top,344.6228,0.6000
+S3,C,,Trial t,error bar bottom,345.8447,-0.3999
+S3,C,,Trial t,bar end,345.2340,0.0999
+S3,C,,Trial t+1,error bar top,352.5652,-5.9000
+S3,C,,Trial t+1,error bar bottom,362.0960,-13.7000
+S3,C,,Trial t+1,bar end,357.3310,-9.8003
+S9,A,AC,State 1,mean marker,283.3413,30.4956
+S9,A,AC,State 1,error bar top,269.4479,38.5286
+S9,A,AC,State 1,error bar bottom,297.2344,22.4629
+S9,A,AC,All State,mean marker,274.6924,35.4963
+S9,A,AC,All State,error bar top,266.8464,40.0327
+S9,A,AC,All State,error bar bottom,282.5381,30.9600
+S9,B,AC,State 1,mean marker,319.7717,9.4322
+S9,B,AC,State 1,error bar top,317.5390,10.7232
+S9,B,AC,State 1,error bar bottom,322.0041,8.1415
+S9,B,AC,All State,mean marker,319.3885,9.6538
+S9,B,AC,All State,error bar top,315.6110,11.8379
+S9,B,AC,All State,error bar bottom,323.1656,7.4700
+S9,C,AC,State 1,mean marker,324.5053,6.6954
+S9,C,AC,State 1,error bar top,322.6133,7.7893
+S9,C,AC,State 1,error bar bottom,326.3971,5.6016
+S9,C,AC,All State,mean marker,321.6970,8.3191
+S9,C,AC,All State,error bar top,318.5700,10.1270
+S9,C,AC,All State,error bar bottom,324.8237,6.5113
+S9,A,PPC,State 1,mean marker,441.3194,15.1630
+S9,A,PPC,State 1,error bar top,440.2160,15.8009
+S9,A,PPC,State 1,error bar bottom,442.4225,14.5252
+S9,A,PPC,All State,mean marker,428.9647,22.3062
+S9,A,PPC,All State,error bar top,426.6095,23.6680
+S9,A,PPC,All State,error bar bottom,431.3195,20.9447
+S9,B,PPC,State 1,mean marker,447.8467,11.3890
+S9,B,PPC,State 1,error bar top,446.6114,12.1033
+S9,B,PPC,State 1,error bar bottom,449.0817,10.6750
+S9,B,PPC,All State,mean marker,445.1742,12.9342
+S9,B,PPC,All State,error bar top,443.9525,13.6406
+S9,B,PPC,All State,error bar bottom,446.3956,12.2280
+S9,C,PPC,State 1,mean marker,450.2980,9.9717
+S9,C,PPC,State 1,error bar top,449.3273,10.5330
+S9,C,PPC,State 1,error bar bottom,451.2684,9.4107
+S9,C,PPC,All State,mean marker,445.1652,12.9394
+S9,C,PPC,All State,error bar top,443.2110,14.0693
+S9,C,PPC,All State,error bar bottom,447.1189,11.8098
+S11,A,AC,State 1,mean marker,284.0294,30.9557
+S11,A,AC,State 1,error bar top,275.9249,35.6416
+S11,A,AC,State 1,error bar bottom,292.1338,26.2699
+S11,A,AC,All State,mean marker,272.0468,37.8839
+S11,A,AC,All State,error bar top,265.5222,41.6563
+S11,A,AC,All State,error bar bottom,278.5711,34.1117
+S11,B,AC,State 1,mean marker,324.2853,7.6805
+S11,B,AC,State 1,error bar top,322.5487,8.6846
+S11,B,AC,State 1,error bar bottom,326.0215,6.6766
+S11,B,AC,All State,mean marker,321.7039,9.1730
+S11,B,AC,All State,error bar top,318.9848,10.7452
+S11,B,AC,All State,error bar bottom,324.4228,7.6010
+S11,C,AC,State 1,mean marker,325.2533,7.1208
+S11,C,AC,State 1,error bar top,323.5977,8.0781
+S11,C,AC,State 1,error bar bottom,326.9085,6.1638
+S11,C,AC,All State,mean marker,322.1530,8.9134
+S11,C,AC,All State,error bar top,320.8032,9.6938
+S11,C,AC,All State,error bar bottom,323.5026,8.1330
+S11,D,AC,State 1,mean marker,325.5118,6.9713
+S11,D,AC,State 1,error bar top,324.4732,7.5719
+S11,D,AC,State 1,error bar bottom,326.5500,6.3711
+S11,D,AC,All State,mean marker,326.0379,6.6672
+S11,D,AC,All State,error bar top,324.4944,7.5596
+S11,D,AC,All State,error bar bottom,327.5811,5.7749
+S11,A,PPC,State 1,mean marker,448.5840,11.8207
+S11,A,PPC,State 1,error bar top,446.6394,12.9451
+S11,A,PPC,State 1,error bar bottom,450.5283,10.6966
+S11,A,PPC,All State,mean marker,436.7913,18.6390
+S11,A,PPC,All State,error bar top,434.6574,19.8728
+S11,A,PPC,All State,error bar bottom,438.9248,17.4055
+S11,B,PPC,State 1,mean marker,446.2122,13.1921
+S11,B,PPC,State 1,error bar top,444.6013,14.1235
+S11,B,PPC,State 1,error bar bottom,447.8228,12.2609
+S11,B,PPC,All State,mean marker,445.9728,13.3305
+S11,B,PPC,All State,error bar top,443.1059,14.9881
+S11,B,PPC,All State,error bar bottom,448.8394,11.6731
+S11,C,PPC,State 1,mean marker,450.9293,10.4647
+S11,C,PPC,State 1,error bar top,450.5362,10.6920
+S11,C,PPC,State 1,error bar bottom,451.3221,10.2376
+S11,C,PPC,All State,mean marker,448.5774,11.8246
+S11,C,PPC,All State,error bar top,445.8018,13.4294
+S11,C,PPC,All State,error bar bottom,451.3527,10.2199
+S11,D,PPC,State 1,mean marker,439.9217,16.8291
+S11,D,PPC,State 1,error bar top,437.8612,18.0205
+S11,D,PPC,State 1,error bar bottom,441.9819,15.6380
+S11,D,PPC,All State,mean marker,453.8169,8.7952
+S11,D,PPC,All State,error bar top,451.8583,9.9276
+S11,D,PPC,All State,error bar bottom,455.7750,7.6631
