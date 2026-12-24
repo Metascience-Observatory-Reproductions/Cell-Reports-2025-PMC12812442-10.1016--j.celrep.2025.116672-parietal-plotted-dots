@@ -2,8 +2,8 @@
 
 **Summary**
 
-- All 312 plotted dots in Supplementary Figures S2C, S3, S9 and S11 equal seeded NumPy normal draws, to within 0.0004 axis units (0.01 pt is the tolerance). There are 72 groups of dots.
-- Each group is `normal(mean, sem * sqrt(n), n)` with a one-decimal mean and SEM (in S2C the second number is the SD). Figures S2C and S3 use `np.random.seed(42)`, Figures S9 and S11 use `np.random.default_rng(42)`, and each figure draws its groups in panel order from a fresh seed.
+- All 312 plotted dots in Supplementary Figures S2C, S3, S9 and S11 equal seeded NumPy normal draws, to within 0.0004 axis units (0.01 pt is the tolerance). There are 36 groups of dots.
+- Each group is `normal(mean, sem * sqrt(n), n)` with a one-decimal mean and SEM (in S2C the second number is the SD). Figures S2C and S3 use `np.random.seed(42)`, Figures S9 and S11 use `np.random.default_rng(42)`, and each figure draws its groups from a fresh seed: panel by panel in S2C and S3, and in S9 and S11 by region and state, then panel.
 - The paper presents the dots as per-session task accuracies (S2C, S3) and per-dataset encoding-model β weights (S9, S11), and tests them statistically. It does not say they were generated.
 - The main text's Figure S2 statistics, "71.6% ± 9.3%" and "73.2%", are the generator's constants. The bars and error bars of Figure S3 equal the generator's mean and SEM, not those of the dots drawn on them. The 14 p-values printed in Figures S9 and S11 equal paired Wilcoxon tests of the dots, although the captions name the Mann-Whitney U test.
 
@@ -178,7 +178,7 @@ Two NumPy generators are used, both with seed 42. The legacy `RandomState` is re
 | 42 | `np.random.seed(42)` (legacy) | Figure S3 | 6 | 72 | 0-71 |
 | 42 | `np.random.default_rng(42)` | Figure S9 | 12 | 90 | 0-89 |
 | 42 | `np.random.default_rng(42)` | Figure S11 | 16 | 120 | 0-119 |
-| **total** | | | 72 | 312 | |
+| **total** | | | 36 | 312 | |
 
 Because the seed is restarted, S2C and S3 share their first 30 standard-normal draws, and so do S9 and S11 for their first 90. The groups differ only in the mean and SD applied to the draws. No draw is skipped within a figure.
 
@@ -189,7 +189,7 @@ Because the seed is restarted, S2C and S3 share their first 30 standard-normal d
 1. **Figure S2C.** The generator constants 71.6 and 9.3 are the main text's "71.6% ± 9.3%", and 73.2 is its Opto mean (the text gives ± 8.1; the generator's SD is 8.2). The dots themselves have mean ± SD 71.70 ± 9.25 and 70.03 ± 6.38, and the mean markers and error bars show these values. The supplement caption's "71.3 ± 4.2" and "70.6 ± 3.1" match neither. A Wilcoxon signed-rank test on the 15 dot pairs gives p = 0.489; the printed value is "p = 0.48".
 2. **Figure S3.** Each bar's end and half error bar equal the generator's mean and SEM (for example −18.60 ± 3.70 for B, Trial t). They are not the mean and SEM of the 12 dots on the bar (−21.08 ± 3.32). The caption's values equal the bars except for A, Trial t (caption ± 0.8, bar ± 0.30) and C, Trial t (caption mean 1.1, bar 0.10). Each bar has 12 dots, while the panels say "10 total sessions". Wilcoxon tests of the dots against 0 give p = 0.001 to 0.470; none equals a printed p-value.
 3. **Figures S9 and S11.** All 56 printed label numbers (mean and ± SEM above each group) equal the dots' own mean and SEM. So do the 28 mean markers and their error bars. The generator constants differ (S9A AC State 1 is drawn with mean 36.4 and labelled 30.50 ± 8.03). All 14 printed p-values equal a paired Wilcoxon signed-rank test of the two groups' dots, paired in drawing order. A Mann-Whitney U test, which the captions name, gives other values (S9A PPC 0.000 against the printed 0.016).
-4. **Fit.** Each of the 72 groups, fitted freely as mean + sd × z, gives back the one-decimal constants in the program above to within 0.0003.
+4. **Fit.** Each of the 36 groups, fitted freely as mean + sd × z, gives back the one-decimal constants in the program above to within 0.0003.
 5. **Control.** Running the same recipe with every other seed from 0 to 999 reproduces at most 6 of the 312 dots (seed 589).
 6. **A negative value.** One dot of Figure S9A (AC, State 1) is at −0.77 on the "total abs(β weight)" axis, a sum of absolute values. It is drawn just below the x axis. Its generated value is −0.77 as well.
 
